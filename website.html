@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>EduLearn - Education Website</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+nav{
+    background:#0b3d91;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    margin:20px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* Hero Section */
+.hero{
+    background:#f4f4f4;
+    text-align:center;
+    padding:80px;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+.hero button{
+    padding:10px 20px;
+    background:#0b3d91;
+    color:white;
+    border:none;
+}
+
+/* Courses */
+.courses{
+    padding:50px;
+    text-align:center;
+}
+
+.course-box{
+    display:inline-block;
+    width:250px;
+    padding:20px;
+    margin:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+/* About */
+.about{
+    background:#f4f4f4;
+    padding:50px;
+    text-align:center;
+}
+
+/* Contact */
+.contact{
+    padding:50px;
+    text-align:center;
+}
+
+input, textarea{
+    width:300px;
+    padding:10px;
+    margin:10px;
+}
+
+/* Footer */
+footer{
+    background:#0b3d91;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+<a href="#">Home</a>
+<a href="#">Courses</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+<h1>Welcome to EduLearn</h1>
+<p>Learn new skills and grow your career with our online courses.</p>
+<button>Start Learning</button>
+</section>
+
+<!-- Courses -->
+<section class="courses">
+<h2>Our Popular Courses</h2>
+
+<div class="course-box">
+<h3>Web Development</h3>
+<p>Learn HTML, CSS, and JavaScript.</p>
+</div>
+
+<div class="course-box">
+<h3>Python Programming</h3>
+<p>Beginner to advanced Python course.</p>
+</div>
+
+<div class="course-box">
+<h3>Database Management</h3>
+<p>Learn SQL and database design.</p>
+</div>
+
+</section>
+
+<!-- About -->
+<section class="about">
+<h2>About Us</h2>
+<p>EduLearn is an online learning platform providing quality education and practical skills for students.</p>
+</section>
+
+<!-- Contact -->
+<section class="contact">
+<h2>Contact Us</h2>
+
+<form>
+<input type="text" placeholder="Your Name"><br>
+<input type="email" placeholder="Your Email"><br>
+<textarea placeholder="Your Message"></textarea><br>
+<button type="submit">Send Message</button>
+</form>
+
+</section>
+
+<!-- Footer -->
+<footer>
+<p>© 2026 EduLearn. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+<script>
+  window.watsonAssistantChatOptions = {
+    integrationID: "105f30fc-b8cc-4557-b5cf-0aaaa7875256", // The ID of this integration.
+    region: "au-syd", // The region your integration is hosted in.
+    serviceInstanceID: "fe0de796-c34f-47bf-bde4-520c96ea9b75", // The ID of your service instance.
+    onLoad: async (instance) => { await instance.render(); }
+  };
+  setTimeout(function(){
+    const t=document.createElement('script');
+    t.src="https://web-chat.global.assistant.watson.appdomain.cloud/versions/" + (window.watsonAssistantChatOptions.clientVersion || 'latest') + "/WatsonAssistantChatEntry.js";
+    document.head.appendChild(t);
+  });
+</script>
